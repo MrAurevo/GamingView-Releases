@@ -1,12 +1,12 @@
 # GamingView
 
-[![GamingView version](https://img.shields.io/github/v/release/Mr-Aurevo-X/GamingView-Releases?style=flat-square&label=&color=e53935)](https://github.com/Mr-Aurevo-X/GamingView-Releases/releases/latest)
+[![GamingView version](https://img.shields.io/github/v/release/MrAurevo/GamingView-Releases?style=flat-square&label=&color=e53935)](https://github.com/MrAurevo/GamingView-Releases/releases/latest)
 [![License: GPL-3.0-or-later](https://img.shields.io/badge/license-GPL--3.0--or--later-blue?style=flat-square)](LICENSE)
 [![Platform: Windows 10/11 x64](https://img.shields.io/badge/platform-Windows%2010%2F11%20x64-555?style=flat-square)](#download)
 
 A local journal of games, AI, computing and the industry that makes them, for Windows, read straight from public feeds, grouped and cross-checked.
 
-This repository hosts the official installers. The source code is in [ViewKit](https://github.com/Mr-Aurevo-X/ViewKit) (`apps/gamingview`).
+This repository hosts the official installers. The source code is in [ViewKit](https://github.com/MrAurevo/ViewKit) (`apps/gamingview`).
 
 ![GamingView](docs/screenshots/ui.png)
 
@@ -18,13 +18,13 @@ A journal of games, AI, computing and the industry that makes them. Despite its 
 - Actors (NVIDIA, AMD, Sony, OpenAI, TSMC, …) cross the desks. Two articles become one story when their titles are close, or when they share an actor and a product name, within 72 hours.
 - **Week**, **Actors** and **Prices** (public price indices; not buying advice, and a price missing from the source is never invented).
 
-The wire contract is described in [`apps/gamingview/schema/wire.schema.json`](https://github.com/Mr-Aurevo-X/ViewKit/blob/main/apps/gamingview/schema/wire.schema.json).
+The wire contract is described in [`apps/gamingview/schema/wire.schema.json`](https://github.com/MrAurevo/ViewKit/blob/main/apps/gamingview/schema/wire.schema.json).
 
 Price indices are public data from their publishers (Pricify, CC BY 4.0; PriceDrift). They are not buying advice.
 
 ## Download
 
-1. Download `GamingView_<version>_x64-setup.exe` from the [latest release](https://github.com/Mr-Aurevo-X/GamingView-Releases/releases/latest).
+1. Download `GamingView_<version>_x64-setup.exe` from the [latest release](https://github.com/MrAurevo/GamingView-Releases/releases/latest).
 2. Check its SHA-256 against the one given in the release note:
 
    ```powershell
@@ -43,11 +43,11 @@ No account, no telemetry, no Mr-Aurevo-X server. Every request goes straight fro
 
 ## Build from source
 
-See the [ViewKit README](https://github.com/Mr-Aurevo-X/ViewKit#build-from-source): `npm install`, `npm run check`, then `npm run installer` in `apps/gamingview`.
+See the [ViewKit README](https://github.com/MrAurevo/ViewKit#build-from-source): `npm install`, `npm run check`, then `npm run installer` in `apps/gamingview`.
 
 ## Security / Contributing
 
-Issues are welcome (bugs, ideas). Pull requests are not accepted. Security issues: see [SECURITY.md](SECURITY.md) (private reporting). Please open issues in [ViewKit](https://github.com/Mr-Aurevo-X/ViewKit/issues) ([CONTRIBUTING.md](CONTRIBUTING.md)).
+Issues are welcome (bugs, ideas). Pull requests are not accepted. Security issues: see [SECURITY.md](SECURITY.md) (private reporting). Please open issues in [ViewKit](https://github.com/MrAurevo/ViewKit/issues) ([CONTRIBUTING.md](CONTRIBUTING.md)).
 
 ## License
 
@@ -57,4 +57,4 @@ Versions 0.7.9 and earlier were released under the PolyForm Noncommercial Licens
 
 ---
 
-[mr-aurevo-x.github.io](https://mr-aurevo-x.github.io)
+[mraurevo.com](https://mraurevo.com)
